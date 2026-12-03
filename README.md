@@ -2,7 +2,7 @@
 
 Buff the strangers around you with one click.
 
-Benefactor lists nearby players outside your group who are missing one of your buffs. Click a name to buff them. It picks the right rank for their level, skips anyone who already has the buff, and keeps the list steady so the row you're about to click doesn't jump away.
+Benefactor lists nearby players outside your group who are missing one of your buffs. Click a name to buff them. It picks the right rank for their level, skips anyone who already has the buff.
 
 Made for World of Warcraft: Forever.
 
@@ -23,11 +23,7 @@ Made for World of Warcraft: Forever.
 
 Benefactor finds players through friendly nameplates. It never changes your nameplate settings: friendly nameplates set to show names only work fine.
 
-## Looks
-
-With EllesmereUI installed, Benefactor matches its look, has its own page in EllesmereUI's options, and can be moved in Unlock Mode. Without it, Benefactor has its own options window.
-
-You can resize the icons and names, color rows by class like a damage meter, and add a background and borders. Show Test Rows fills the list with sample players while you set it up.
+If you use EllesmereUI, Benefactor plugs into it: it matches its look, gets its own page in EllesmereUI's options, and moves with Unlock Mode. Without it, Benefactor has its own options window.
 
 ## Commands
 

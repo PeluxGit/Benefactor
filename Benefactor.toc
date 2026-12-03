@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: Benefactor
+## Notes: Buff nearby players who are missing your buffs. /bnf for options.
+## Author: PeluxGit
+## Version: {current version}
+## SavedVariables: BenefactorDB
+## OptionalDeps: EllesmereUI
+## Category: User Interface
+## X-Website: https://github.com/PeluxGit/Benefactor
+## X-Curse-Project-ID: 1826515
+## X-Credits: Buff, rank and range logic adapted from Passerby Buffs by BloodnGrit (MIT, LICENSE-PasserbyBuffs.txt)
+
+src/locale.lua
+src/config.lua
+src/data.lua
+src/core.lua
+src/ui/list.lua
+src/ui/options.lua
+src/thanks.lua
+src/slash.lua
+src/events.lua
